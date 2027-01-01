@@ -22,7 +22,9 @@
 [Open the editor](https://dcl.ynovka.ru/), choose **+ New project**, give it a name and choose **New file**. Name the file `Hello` and replace its contents.
 
 ```dc
-message Hello(name: String = "Ada") {
+message Hello(
+    name: String = "Ada"
+) {
     text("Hello, $name!")
 }
 ```
