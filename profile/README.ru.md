@@ -42,4 +42,6 @@ message Hello(
 
 Сопоставьте [Welcome.dc](https://github.com/Discord-Components-Lang/dc-lang-examples/blob/main/templates/Welcome.dc), [входные данные](https://github.com/Discord-Components-Lang/dc-lang-examples/blob/main/input/Welcome.json) и [JSON для Discord](https://github.com/Discord-Components-Lang/dc-lang-examples/blob/main/expected/Welcome.json). Задайте `show` значение `false`, чтобы скрыть кнопку Join.
 
+[Навык dc-lang-posts](https://github.com/Discord-Components-Lang/dc-lang-examples/blob/main/README.ru.md#dc-lang-posts) создаёт и проверяет посты .dc по описанию, готовому тексту или JSON.
+
 [Справочник](https://dcl.ynovka.ru/#docs) · [Примеры](https://github.com/Discord-Components-Lang/dc-lang-examples/blob/main/README.ru.md) · [Спецификация](https://github.com/Discord-Components-Lang/.github/blob/main/spec/index.ru.md) · [План](https://github.com/Discord-Components-Lang/.github/blob/main/ROADMAP.md) · [Как участвовать](https://github.com/Discord-Components-Lang/.github/blob/main/CONTRIBUTING.md)

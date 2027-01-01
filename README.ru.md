@@ -25,6 +25,8 @@
 | [spec](spec/index.ru.md) | Правила языка, [грамматика](spec/Dc.bnf), [схема](spec/schema.json) и [JSON для Discord](spec/JSON.md) |
 | [assets](assets) | Логотипы для двух тем и иллюстрации для [справочника компонентов](spec/REFERENCE.md) |
 
+[Навык dc-lang-posts](https://github.com/Discord-Components-Lang/dc-lang-examples/blob/main/README.ru.md#dc-lang-posts) создаёт и проверяет посты .dc по описанию, готовому тексту или JSON.
+
 ## Проверка изменений
 
 [Откройте редактор](https://dcl.ynovka.ru/) или проверьте [Welcome.dc](https://github.com/Discord-Components-Lang/dc-lang-examples/blob/main/templates/Welcome.dc) в IntelliJ с аргументами `{"name":"Ada","show":true}`. Должны появиться приветствие и кнопка Join.

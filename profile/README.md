@@ -42,4 +42,6 @@ Install [VS Code](https://github.com/Discord-Components-Lang/dc-lang-vscode) or 
 
 Compare [Welcome.dc](https://github.com/Discord-Components-Lang/dc-lang-examples/blob/main/templates/Welcome.dc) with [its input](https://github.com/Discord-Components-Lang/dc-lang-examples/blob/main/input/Welcome.json) and [Discord JSON](https://github.com/Discord-Components-Lang/dc-lang-examples/blob/main/expected/Welcome.json). Set `show` to `false` to hide the Join button.
 
+Use the [dc-lang-posts skill](https://github.com/Discord-Components-Lang/dc-lang-examples/blob/main/README.md#dc-lang-posts) to turn a brief, finished copy or JSON into a tested .dc post.
+
 [Guide](https://dcl.ynovka.ru/#docs) · [Examples](https://github.com/Discord-Components-Lang/dc-lang-examples) · [Specification](https://github.com/Discord-Components-Lang/.github/blob/main/spec/index.md) · [Roadmap](https://github.com/Discord-Components-Lang/.github/blob/main/ROADMAP.md) · [Contributing](https://github.com/Discord-Components-Lang/.github/blob/main/CONTRIBUTING.md)

@@ -25,6 +25,8 @@
 | [spec](spec/index.md) | Language rules, [grammar](spec/Dc.bnf), [schema](spec/schema.json) and [Discord JSON](spec/JSON.md) |
 | [assets](assets) | Light and dark logos and illustrations for the [component reference](spec/REFERENCE.md) |
 
+Use the [dc-lang-posts skill](https://github.com/Discord-Components-Lang/dc-lang-examples/blob/main/README.md#dc-lang-posts) to turn a brief, finished copy or JSON into a tested .dc post.
+
 ## Check a change
 
 [Open the editor](https://dcl.ynovka.ru/) or preview [Welcome.dc](https://github.com/Discord-Components-Lang/dc-lang-examples/blob/main/templates/Welcome.dc) in IntelliJ with `{"name":"Ada","show":true}`. Expect a greeting and a Join button.
